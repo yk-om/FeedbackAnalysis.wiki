@@ -57,10 +57,11 @@ Reply *要検討
 ```
 ------------------------------------------------
 ```
+CloudFunctionによる冗長化(タイムラインとして特定のユーザーの目標を全件取得するため)
 Goals
 |
 |
-userRef (cloudFunction)
+userRef
 Time(created_atで十分？)
 ジャンル
 新しく始めたこと 
