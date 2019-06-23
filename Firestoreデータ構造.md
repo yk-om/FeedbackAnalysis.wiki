@@ -127,20 +127,18 @@ Firestore-root
    |
    ---Goals (collection)
          |
-         --- uid (documents)
-              |
-              --- userPosts (collection)
-                    |
-                    --- postId (documents)
-                    |     |
-                    |     --- title: "Post Title"
-                    |     |
-                    |     --- date: September 03, 2018 at 6:16:58 PM UTC+3
-                    |
-                    --- postId (documents)
-                          |
-                          --- title: "Post Title"
-                          |
-                          --- date: September 03, 2018 at 6:16:58 PM UTC+3
+         --- postId (documents)
+         |     |
+         |     --- genre: ["勉強", "仕事"]
+         |     |
+         |     --- updated_at: September 03, 2018 at 6:16:58 PM UTC+3
+         |     |
+         |     --- created_at: September 03, 2018 at 6:16:58 PM UTC+3
+         |
+         --- postId (documents)
+               |
+               --- title: "Post Title"
+               |
+               --- date: September 03, 2018 at 6:16:58 PM UTC+3
 ```
 --------------------------------------------
