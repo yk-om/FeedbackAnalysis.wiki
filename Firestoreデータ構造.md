@@ -102,3 +102,42 @@ Reply *要検討
 - [ ] StrongPoint
 
 -------------------------------------------
+
+
+Firestore-root
+   |
+   --- User (collection)
+   |     |
+   |     --- uid (documents)
+   |          |
+   |          --- name: "User Name"
+   |          |
+   |          --- email: "email@email.com"
+   |
+   --- Following (collection)
+   |      |
+   |      --- uid (document)
+   |           |
+   |           --- userFollowing (collection)
+   |                 |
+   |                 --- uid (documents)
+   |                 |
+   |                 --- uid (documents)
+   |
+   ---Goals (collection)
+         |
+         --- uid (documents)
+              |
+              --- userPosts (collection)
+                    |
+                    --- postId (documents)
+                    |     |
+                    |     --- title: "Post Title"
+                    |     |
+                    |     --- date: September 03, 2018 at 6:16:58 PM UTC+3
+                    |
+                    --- postId (documents)
+                          |
+                          --- title: "Post Title"
+                          |
+                          --- date: September 03, 2018 at 6:16:58 PM UTC+3
