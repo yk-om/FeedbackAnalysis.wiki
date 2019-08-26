@@ -2,7 +2,7 @@
 
 ------------------------------------------------
 ## Users
-<img width="500" alt="Screen Shot 2019-08-27 at 3 31 11" src="https://user-images.githubusercontent.com/39009922/63713829-63a80880-c87b-11e9-8839-fbd96465cc00.png">
+<img width="850" alt="Screen Shot 2019-08-27 at 3 31 11" src="https://user-images.githubusercontent.com/39009922/63713829-63a80880-c87b-11e9-8839-fbd96465cc00.png">
 <img width="850" alt="Screen Shot 2019-08-27 at 3 31 15" src="https://user-images.githubusercontent.com/39009922/63713830-63a80880-c87b-11e9-9bea-65521aeace7d.png">
 <img width="850" alt="Screen Shot 2019-08-27 at 3 31 21" src="https://user-images.githubusercontent.com/39009922/63713831-64409f00-c87b-11e9-8672-1accc602bc2a.png">
 <img width="850" alt="Screen Shot 2019-08-27 at 3 31 24" src="https://user-images.githubusercontent.com/39009922/63713832-64409f00-c87b-11e9-98da-e9f0684bb757.png">
