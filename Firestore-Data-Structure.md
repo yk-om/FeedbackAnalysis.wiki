@@ -22,10 +22,10 @@
 ## Follows
 <img width="850" alt="Screen Shot 2019-08-27 at 3 32 04" src="https://user-images.githubusercontent.com/39009922/63713842-6571cc00-c87b-11e9-9be2-c2ebf3cda6c9.png">
 <img width="850" alt="Screen Shot 2019-08-27 at 3 32 09" src="https://user-images.githubusercontent.com/39009922/63713843-6571cc00-c87b-11e9-9345-6d20a5c104de.png">
+<img width="850" alt="Screen Shot 2019-08-27 at 3 32 14" src="https://user-images.githubusercontent.com/39009922/63713844-6571cc00-c87b-11e9-97ff-1c261624c3ca.png">
 
 -------------------------------------------------
 ## Conversations
-<img width="850" alt="Screen Shot 2019-08-27 at 3 32 14" src="https://user-images.githubusercontent.com/39009922/63713844-6571cc00-c87b-11e9-97ff-1c261624c3ca.png">
 <img width="850" alt="Screen Shot 2019-08-27 at 3 32 20" src="https://user-images.githubusercontent.com/39009922/63713846-6571cc00-c87b-11e9-9959-b60f317d2154.png">
 <img width="850" alt="Screen Shot 2019-08-27 at 3 32 43" src="https://user-images.githubusercontent.com/39009922/63713847-660a6280-c87b-11e9-87f6-1584b5db0069.png">
 
